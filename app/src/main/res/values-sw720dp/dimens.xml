@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">64dp</dimen>
+    <dimen name="content_max_width">560dp</dimen>
+
+    <dimen name="text_display">34sp</dimen>
+    <dimen name="text_headline">26sp</dimen>
+
+    <dimen name="list_content_padding_horizontal">24dp</dimen>
+    <dimen name="card_margin">16dp</dimen>
+</resources>

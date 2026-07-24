@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PostsApp</string>
+
+    <string name="login_title">Sign in</string>
+    <string name="login_subtitle">Access your professional workspace</string>
+    <string name="hint_username">Login</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_connect">Sign in</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+
+    <string name="posts_title">Posts list</string>
+    <string name="btn_logout">Log out</string>
+    <string name="error_network">Network error. Please try again.</string>
+    <string name="error_no_connection">No internet connection available</string>
+    <string name="error_server">Server error (code %1$d)</string>
+    <string name="error_network_generic">Network error</string>
+    <string name="btn_retry">Retry</string>
+    <string name="empty_state_title">No posts available</string>
+    <string name="empty_state_subtitle">Pull down to refresh</string>
+    <string name="loading_posts">Loading posts…</string>
+    <string name="loading_more_posts">Loading more posts…</string>
+    <string name="search_hint">Search posts…</string>
+    <string name="no_results">No results for this search</string>
+
+    <string name="post_detail_title">Post detail</string>
+</resources>

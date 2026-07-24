@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale (8dp grid) -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+    <!-- On phones this is wider than the screen; ConstraintLayout max width still applies. -->
+    <dimen name="content_max_width">600dp</dimen>
+
+    <dimen name="text_display">28sp</dimen>
+    <dimen name="text_headline">22sp</dimen>
+    <dimen name="text_title">18sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_label">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+
+    <dimen name="card_corner_radius">10dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_accent_width">4dp</dimen>
+    <dimen name="button_corner_radius">8dp</dimen>
+    <dimen name="input_corner_radius">8dp</dimen>
+    <dimen name="card_margin">@dimen/spacing_sm</dimen>
+    <dimen name="card_padding">@dimen/spacing_md</dimen>
+
+    <dimen name="button_min_height">48dp</dimen>
+    <dimen name="input_spacing">12dp</dimen>
+    <dimen name="list_content_padding_horizontal">0dp</dimen>
+    <dimen name="list_content_padding_bottom">@dimen/spacing_sm</dimen>
+
+    <dimen name="shimmer_height">72dp</dimen>
+    <dimen name="shimmer_overlay_width">120dp</dimen>
+    <dimen name="login_top_margin">48dp</dimen>
+    <dimen name="login_title_bottom_margin">32dp</dimen>
+    <dimen name="toolbar_elevation">0dp</dimen>
+</resources>

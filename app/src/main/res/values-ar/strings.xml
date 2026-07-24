@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">تطبيق المنشورات</string>
+
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="login_subtitle">الوصول إلى مساحة العمل المهنية</string>
+    <string name="hint_username">Login</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_connect">دخول</string>
+    <string name="error_empty_fields">يرجى ملء جميع الحقول</string>
+
+    <string name="posts_title">قائمة المنشورات</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="error_network">خطأ في الشبكة. يرجى المحاولة مجدداً.</string>
+    <string name="error_no_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="error_server">خطأ في الخادم (رمز %1$d)</string>
+    <string name="error_network_generic">خطأ في الشبكة</string>
+    <string name="btn_retry">إعادة المحاولة</string>
+    <string name="empty_state_title">لا توجد منشورات متاحة</string>
+    <string name="empty_state_subtitle">اسحب للأسفل للتحديث</string>
+    <string name="loading_posts">جاري تحميل المنشورات…</string>
+    <string name="loading_more_posts">جاري تحميل المزيد من المنشورات…</string>
+    <string name="search_hint">البحث في المنشورات…</string>
+    <string name="no_results">لا توجد نتائج لهذا البحث</string>
+
+    <string name="post_detail_title">تفاصيل المنشور</string>
+</resources>
