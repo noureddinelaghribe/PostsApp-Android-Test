@@ -1,14 +1,17 @@
 package com.example.postsapp.ui;
 
 import android.os.Bundle;
+import android.view.Gravity;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.Fragment;
 
+import com.example.postsapp.R;
 import com.example.postsapp.databinding.FragmentPostDetailBinding;
 import com.example.postsapp.model.Post;
 
@@ -54,9 +57,22 @@ public class PostDetailFragment extends Fragment {
             binding.textDetailBody.setText(args.getString(ARG_BODY));
         }
 
+        setupToolbarBrand();
+
         // Toolbar back arrow pops the back stack, same as the system Back button.
         binding.toolbar.setNavigationOnClickListener(v ->
                 requireActivity().getSupportFragmentManager().popBackStack());
+    }
+
+    /** Logo + app name sit in the toolbar next to the back arrow. */
+    private void setupToolbarBrand() {
+        View brandView = LayoutInflater.from(requireContext())
+                .inflate(R.layout.view_toolbar_brand, binding.toolbar, false);
+        Toolbar.LayoutParams params = new Toolbar.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.MATCH_PARENT);
+        params.gravity = Gravity.CENTER_VERTICAL;
+        binding.toolbar.addView(brandView, params);
     }
 
     @Override

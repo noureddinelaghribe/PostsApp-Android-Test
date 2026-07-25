@@ -38,4 +38,5 @@
     <dimen name="login_top_margin">48dp</dimen>
     <dimen name="login_title_bottom_margin">32dp</dimen>
     <dimen name="toolbar_elevation">0dp</dimen>
+    <dimen name="toolbar_logo_size">28dp</dimen>
 </resources>

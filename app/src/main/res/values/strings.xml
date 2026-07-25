@@ -19,8 +19,7 @@
     <string name="empty_state_subtitle">Tirez vers le bas pour actualiser</string>
     <string name="loading_posts">Chargement des posts…</string>
     <string name="loading_more_posts">Chargement de posts supplémentaires…</string>
-    <string name="search_hint">Rechercher un post…</string>
-    <string name="no_results">Aucun résultat pour cette recherche</string>
+
 
     <string name="post_detail_title">Détail du post</string>
 </resources>

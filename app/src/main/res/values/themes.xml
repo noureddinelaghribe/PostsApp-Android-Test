@@ -37,7 +37,8 @@
     </style>
 
     <style name="Widget.PostsApp.Toolbar" parent="Widget.Material3.Toolbar">
-        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:background">@color/toolbar_background</item>
+        <item name="backgroundTint">@color/toolbar_background</item>
         <item name="titleTextColor">?attr/colorOnSurface</item>
         <item name="subtitleTextColor">?attr/colorOnSurfaceVariant</item>
         <item name="android:elevation">0dp</item>

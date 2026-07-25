@@ -11,7 +11,7 @@
         style="@style/Widget.PostsApp.Toolbar"
         android:layout_width="0dp"
         android:layout_height="?attr/actionBarSize"
-        android:title="@string/post_detail_title"
+        app:contentInsetStartWithNavigation="@dimen/spacing_sm"
         app:navigationIcon="@drawable/ic_arrow_back"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"

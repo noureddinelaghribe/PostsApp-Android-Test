@@ -15,12 +15,33 @@ networking.
 - **Gradle Plugin**: 8.7.3 / Gradle 8.9
 - **compileSdk / targetSdk**: 34 — **minSdk**: 24
 
-## Build & Run
+## How to Import & Run in Android Studio
 
-1. Open the project folder in **Android Studio**.
-2. Let Gradle sync (downloads Room, Retrofit, Security-Crypto, SplashScreen —
-   internet required on first sync).
-3. Launch an emulator (API 24+) and click **Run 'app'**.
+### Option 1: Directly from Android Studio (Recommended)
+
+1. Launch **Android Studio**.
+2. On the Welcome screen, click **Get from VCS** (or go to **File > New > Project from Version Control...** if Android Studio is already open).
+3. Select **Git** as the Version control system.
+4. Copy and paste the GitHub Repository URL:
+   ```text
+   https://github.com/noureddinelaghribe/PostsApp-Android-Test.git
+   ```
+5. Choose your desired local **Directory** and click **Clone**.
+6. Wait for Android Studio to finish cloning and automatically run the **Gradle Sync** (this will download Room, Retrofit, Security-Crypto, etc. — internet required on first sync).
+7. Select an emulator or connected device (API 24+) and click **Run 'app'** (or press `Shift + F10`).
+
+---
+
+### Option 2: Via Terminal / Command Line
+
+1. Open your terminal or command prompt and clone the repository:
+   ```bash
+   git clone https://github.com/noureddinelaghribe/PostsApp-Android-Test.git
+   ```
+2. Open **Android Studio**.
+3. Click **Open** (or **File > Open...**) and select the cloned folder `PostsApp-Android-Test`.
+4. Allow Gradle to finish syncing dependencies.
+5. Select a device/emulator and click **Run 'app'**.
 
 ## Architecture
 
@@ -81,8 +102,7 @@ scroll via `OnScrollListener` near the bottom of the list.
 - **Automatic dark mode** (`values-night/colors.xml`)
 - **Shimmer** on the very first load
 - **Fade-in animation** on the pagination footer (indicator + text)
-- **Dedicated empty state** (empty list / no search results)
-- **Search** (SearchView in toolbar, filters titles locally)
+- **Dedicated empty state** (when no posts are available)
 - **Slide transitions** between list and detail
 - **Snackbar** when data is already displayed
 - **Login screen**: Login + password fields, auto-redirect when session is valid

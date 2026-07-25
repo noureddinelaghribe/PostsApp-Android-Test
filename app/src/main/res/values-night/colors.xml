@@ -38,6 +38,7 @@
     <color name="white">#FFFFFF</color>
     <color name="error">@color/md_error</color>
     <color name="shimmer_base">@color/md_surface_variant</color>
+    <color name="toolbar_background">@color/md_surface</color>
     <color name="toolbar_divider">#334155</color>
     <color name="card_accent">@color/md_primary</color>
 </resources>

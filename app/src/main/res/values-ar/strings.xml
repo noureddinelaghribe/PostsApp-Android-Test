@@ -19,8 +19,6 @@
     <string name="empty_state_subtitle">اسحب للأسفل للتحديث</string>
     <string name="loading_posts">جاري تحميل المنشورات…</string>
     <string name="loading_more_posts">جاري تحميل المزيد من المنشورات…</string>
-    <string name="search_hint">البحث في المنشورات…</string>
-    <string name="no_results">لا توجد نتائج لهذا البحث</string>
 
     <string name="post_detail_title">تفاصيل المنشور</string>
 </resources>

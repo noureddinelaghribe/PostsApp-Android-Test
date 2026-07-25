@@ -19,8 +19,6 @@
     <string name="empty_state_subtitle">Pull down to refresh</string>
     <string name="loading_posts">Loading posts…</string>
     <string name="loading_more_posts">Loading more posts…</string>
-    <string name="search_hint">Search posts…</string>
-    <string name="no_results">No results for this search</string>
 
     <string name="post_detail_title">Post detail</string>
 </resources>
