@@ -1,6 +1,6 @@
 # PostsApp — Android Developer Technical Test (Java)
 
-**Auteur :** Noureddine Laghribe  
+**Auteur :** Noureddine Laghrib
 **Repository GitHub :** [https://github.com/noureddinelaghribe/PostsApp-Android-Test](https://github.com/noureddinelaghribe/PostsApp-Android-Test)
 
 Native Android app in Java covering the original spec (fake login, session
